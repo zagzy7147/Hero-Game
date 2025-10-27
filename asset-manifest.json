@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Hero-Game/static/css/main.d3c1ac3a.css",
+    "main.js": "/Hero-Game/static/js/main.73e24bd7.js",
+    "static/js/453.a3129567.chunk.js": "/Hero-Game/static/js/453.a3129567.chunk.js",
+    "index.html": "/Hero-Game/index.html",
+    "main.d3c1ac3a.css.map": "/Hero-Game/static/css/main.d3c1ac3a.css.map",
+    "main.73e24bd7.js.map": "/Hero-Game/static/js/main.73e24bd7.js.map",
+    "453.a3129567.chunk.js.map": "/Hero-Game/static/js/453.a3129567.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3c1ac3a.css",
+    "static/js/main.73e24bd7.js"
+  ]
+}
